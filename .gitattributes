@@ -1,0 +1,9 @@
+# Keep vendored native dependencies out of language statistics.
+eventtrade/cpp/third/* linguist-vendored
+
+# Normalize text files across Windows/Linux development environments.
+* text=auto
+*.py text eol=lf
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.md text eol=lf

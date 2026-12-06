@@ -1,0 +1,15 @@
+# EventTrade Engine — Attribution Notice
+
+EventTrade Engine is a derivative modernization of the open-source
+**AsyncAlgoTrading/aat** project. Original copyright notices and the Apache
+License 2.0 terms for upstream work remain applicable. Bundled third-party C++
+components retain their own license/notices under `eventtrade/cpp/third/`.
+
+This derivative repository contains substantial repository-level changes,
+including package/namespace renaming, modern Python build compatibility,
+cleanup of obsolete integrations, a new engineering demonstration interface,
+pre-trade risk controls, benchmarking tooling, documentation, test updates,
+and subsequent maintenance by Varun Dixit.
+
+Upstream project reference:
+https://github.com/AsyncAlgoTrading/aat

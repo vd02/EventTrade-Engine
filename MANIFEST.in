@@ -1,0 +1,21 @@
+graft eventtrade
+include LICENSE
+include NOTICE
+include README.md
+include ARCHITECTURE.md
+include CHANGELOG.md
+include setup.cfg
+include pyproject.toml
+include Makefile
+graft eventtrade/cpp
+graft data
+graft interface
+graft benchmarks
+
+global-exclude *~
+global-exclude *.pyc
+global-exclude *.pyo
+global-exclude *.pyd
+global-exclude .git
+global-exclude .ipynb_checkpoints
+global-exclude .DS_Store
