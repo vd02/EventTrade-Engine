@@ -2,8 +2,6 @@
 
 EventTrade Engine is an event-driven trading and backtesting framework built around a Python orchestration layer and an optional C++ order-book core. It is designed as an engineering project first: the repository demonstrates event dispatch, order lifecycle management, pre-trade risk checks, exchange abstraction, portfolio state, backtesting, native bindings, testing, and local performance measurement.
 
-> This repository is a derivative modernization of the open-source AsyncAlgoTrading/aat project. See `NOTICE` and `LICENSE` for attribution and license details.
-
 ## What it demonstrates
 
 - **Async event engine** — market data and internal events are routed through asynchronous handlers.
@@ -138,10 +136,6 @@ python -m pytest -q .\eventtrade\tests .\tests
 ```
 
 The suite covers enums, instruments, order/trade models, order-book matching and flags, periodic behavior, portfolio calculations, compatibility helpers, risk controls, and interface contracts.
-
-## Attribution and license
-
-This repository contains derivative work based on AsyncAlgoTrading/aat and retains the Apache License 2.0 terms. Upstream attribution is documented in [NOTICE](NOTICE). Bundled third-party C++ libraries retain their own notices/licenses inside `eventtrade/cpp/third/`.
 
 
 ## Revamp notes
